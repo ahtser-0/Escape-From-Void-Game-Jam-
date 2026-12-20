@@ -1,0 +1,1 @@
+draw_healthbar(x_pos, y_pos, _width, _height, obj_player._health, black_col, min_color, max_color, 0, true, true);
